@@ -1,0 +1,99 @@
+# Requirements for NSX Fine-Tuning Project
+# Tested and working configuration from myenv2
+# 
+# INSTALLATION INSTRUCTIONS:
+# 
+# Step 1: Create a virtual environment
+#   python3 -m venv myenv
+#   source myenv/bin/activate  # On macOS/Linux
+#   myenv\Scripts\activate     # On Windows
+# 
+# Step 2: Install PyTorch first (choose based on your system)
+# 
+# For CPU only (macOS, or systems without NVIDIA GPU):
+#   pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2
+# 
+# For GPU with CUDA 11.8:
+#   pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu118
+# 
+# For GPU with CUDA 12.1:
+#   pip install torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2 --index-url https://download.pytorch.org/whl/cu121
+# 
+# Step 3: Install other requirements:
+#   pip install -r requirements.txt
+#
+
+# Core ML Libraries
+transformers==4.57.1
+datasets==4.4.0
+accelerate==1.11.0
+
+# Fine-Tuning (LoRA/PEFT)
+peft==0.17.1
+
+# Data Processing
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==22.0.0
+
+# Tokenization
+tokenizers==0.22.1
+regex==2025.11.3
+
+# Model Storage and Safety
+safetensors==0.6.2
+huggingface-hub==0.36.0
+
+# Utilities
+tqdm==4.67.1
+psutil==7.1.3
+filelock==3.20.0
+fsspec==2025.10.0
+packaging==25.0
+
+# Data Serialization
+dill==0.4.0
+multiprocess==0.70.18
+xxhash==3.6.0
+PyYAML==6.0.3
+
+# HTTP and Networking
+requests==2.32.5
+urllib3==2.5.0
+certifi==2025.10.5
+httpx==0.28.1
+httpcore==1.0.9
+aiohttp==3.13.2
+aiohappyeyeballs==2.6.1
+aiosignal==1.4.0
+anyio==4.11.0
+sniffio==1.3.1
+h11==0.16.0
+idna==3.11
+charset-normalizer==3.4.4
+
+# Additional Libraries
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+pillow==12.0.0
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+six==1.17.0
+typing_extensions==4.15.0
+attrs==25.4.0
+frozenlist==1.8.0
+multidict==6.7.0
+propcache==0.4.1
+yarl==1.22.0
+
+# Math and Symbolic Computing
+sympy==1.14.0
+mpmath==1.3.0
+networkx==3.5
+
+# Hugging Face Extensions
+hf-xet==1.2.0
+
+# Note: torch, torchvision, and torchaudio should be installed separately
+# as shown in Step 2 above, based on your hardware configuration

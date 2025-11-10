@@ -1,0 +1,244 @@
+[
+  {
+    "question": "How would you design a multi-site NSX deployment with centralized security management?",
+    "category": "Architecture & Design",
+    "topics": ["NSX Federation", "Security", "Multi-site"],
+    "reasoning": "Combines NSX Federation, Global Manager, and universal security policies"
+  },
+  {
+    "question": "What are the key differences in network architecture between using NSX VPC versus traditional Tier-0/Tier-1 gateways for Kubernetes workloads?",
+    "category": "Architecture & Design",
+    "topics": ["NSX VPC", "Tier-0/Tier-1", "Kubernetes"],
+    "reasoning": "Compares two networking models in context of modern workloads"
+  },
+  {
+    "question": "If I'm experiencing performance issues with vSAN, what NSX networking configurations should I verify first?",
+    "category": "Troubleshooting",
+    "topics": ["vSAN", "NSX", "Performance"],
+    "reasoning": "Cross-component troubleshooting combining storage and network"
+  },
+  {
+    "question": "How does the upgrade process differ between a standalone NSX deployment and NSX integrated with VCF 9.0?",
+    "category": "Lifecycle Management",
+    "topics": ["NSX Upgrade", "VCF 9.0", "SDDC Manager"],
+    "reasoning": "Tests understanding of VCF 9.0 restrictions and orchestration"
+  },
+  {
+    "question": "What security considerations should I address when migrating from NSX Manager API to Policy API?",
+    "category": "Security & Migration",
+    "topics": ["API Migration", "NSX Policy", "Security"],
+    "reasoning": "Combines API deprecation knowledge with security best practices"
+  },
+  {
+    "question": "Can you walk me through the network path of a packet from a VM in one VPC to a VM in another VPC in the same NSX environment?",
+    "category": "Networking Concepts",
+    "topics": ["NSX VPC", "Transit Gateway", "Routing"],
+    "reasoning": "Tests deep understanding of VPC networking and transit gateway function"
+  },
+  {
+    "question": "What are the trade-offs between using Foundation Load Balancer versus Avi Load Balancer for my Supervisor deployment?",
+    "category": "Architecture & Design",
+    "topics": ["Load Balancing", "Supervisor", "Design Decisions"],
+    "reasoning": "Requires comparing two load balancing options with pros/cons"
+  },
+  {
+    "question": "How would you troubleshoot connectivity issues between physical servers and NSX overlay segments?",
+    "category": "Troubleshooting",
+    "topics": ["NSX Edge Bridging", "Overlay", "VLAN"],
+    "reasoning": "Tests understanding of bridging functionality and hybrid environments"
+  },
+  {
+    "question": "What's the recommended approach for implementing disaster recovery across two VCF sites?",
+    "category": "Architecture & Design",
+    "topics": ["Disaster Recovery", "vSAN Stretched Clusters", "Site Recovery"],
+    "reasoning": "Combines multiple DR technologies and design patterns"
+  },
+  {
+    "question": "How does NSX handle distributed firewall rules when a VM moves between hosts in the same cluster?",
+    "category": "Networking Concepts",
+    "topics": ["Distributed Firewall", "VM Mobility", "Security"],
+    "reasoning": "Tests understanding of distributed firewall architecture"
+  },
+  {
+    "question": "What monitoring and observability tools would you use to track the health of a multi-tenant NSX environment?",
+    "category": "Operations & Monitoring",
+    "topics": ["VCF Operations", "NSX Dashboards", "Multi-tenancy"],
+    "reasoning": "Combines monitoring tools with multi-tenant architecture"
+  },
+  {
+    "question": "If I need to support Windows containers with Active Directory authentication in Kubernetes, what components do I need?",
+    "category": "Kubernetes & Containers",
+    "topics": ["VKS", "Windows", "gMSA", "Active Directory"],
+    "reasoning": "Tests knowledge of Windows node pools and gMSA integration"
+  },
+  {
+    "question": "How would you design networking for a Supervisor cluster that needs to support both VM Service and VKS clusters?",
+    "category": "Architecture & Design",
+    "topics": ["Supervisor", "VM Service", "VKS", "Networking"],
+    "reasoning": "Combines multiple workload types on Supervisor"
+  },
+  {
+    "question": "What's the impact of enabling NSX on existing Distributed Virtual Port Groups used by management VMs?",
+    "category": "Migration & Integration",
+    "topics": ["NSX Activation", "DVPG", "Distributed Firewall"],
+    "reasoning": "Tests understanding of NSX activation requirements and exclusion lists"
+  },
+  {
+    "question": "How do you ensure compliance and security posture across a large VCF deployment with multiple workload domains?",
+    "category": "Security & Compliance",
+    "topics": ["VCF Operations", "Compliance", "Security Baseline"],
+    "reasoning": "Combines compliance frameworks with multi-domain management"
+  },
+  {
+    "question": "What automation approach would you recommend for provisioning NSX network segments across multiple sites?",
+    "category": "Automation",
+    "topics": ["NSX Terraform", "Federation", "Infrastructure as Code"],
+    "reasoning": "Tests knowledge of automation tools and multi-site scenarios"
+  },
+  {
+    "question": "How does transport node preparation differ between ESXi hosts and NSX Edge nodes?",
+    "category": "Networking Concepts",
+    "topics": ["Transport Nodes", "NSX Edge", "ESXi"],
+    "reasoning": "Compares two types of transport nodes and their configurations"
+  },
+  {
+    "question": "What factors should I consider when sizing NSX Edge clusters for a production environment?",
+    "category": "Capacity Planning",
+    "topics": ["NSX Edge", "Sizing", "High Availability"],
+    "reasoning": "Tests understanding of edge cluster models and capacity planning"
+  },
+  {
+    "question": "How would you implement network segmentation for a three-tier application using NSX?",
+    "category": "Architecture & Design",
+    "topics": ["Micro-segmentation", "Distributed Firewall", "Application Security"],
+    "reasoning": "Practical application of NSX security features"
+  },
+  {
+    "question": "What's the relationship between NSX Projects, VPCs, and vSphere Namespaces in VCF 9.0?",
+    "category": "Networking Concepts",
+    "topics": ["NSX Projects", "VPC", "Namespaces", "Multi-tenancy"],
+    "reasoning": "Tests understanding of new VCF 9.0 constructs and relationships"
+  },
+  {
+    "question": "How do you migrate workloads from a VDS-based network to NSX overlay segments with minimal downtime?",
+    "category": "Migration & Integration",
+    "topics": ["VDS", "NSX Segments", "Migration"],
+    "reasoning": "Practical migration scenario combining multiple technologies"
+  },
+  {
+    "question": "What's the difference in packet flow between overlay and VLAN transport zones in NSX?",
+    "category": "Networking Concepts",
+    "topics": ["Transport Zones", "Overlay", "VLAN", "Encapsulation"],
+    "reasoning": "Deep technical understanding of NSX data plane"
+  },
+  {
+    "question": "How would you design a backup and recovery strategy for NSX Manager in a federated environment?",
+    "category": "Disaster Recovery",
+    "topics": ["NSX Federation", "Backup", "Global Manager", "Local Manager"],
+    "reasoning": "Combines federation architecture with backup/recovery"
+  },
+  {
+    "question": "What performance metrics should I monitor to identify bottlenecks in NSX Edge nodes?",
+    "category": "Operations & Monitoring",
+    "topics": ["NSX Edge", "Performance", "Monitoring"],
+    "reasoning": "Practical monitoring and troubleshooting scenario"
+  },
+  {
+    "question": "How does BGP routing configuration differ between Tier-0 gateways in standalone NSX versus NSX Federation?",
+    "category": "Networking Concepts",
+    "topics": ["BGP", "Tier-0", "Federation", "Routing"],
+    "reasoning": "Compares routing in different deployment models"
+  },
+  {
+    "question": "What are the networking prerequisites for deploying Data Services Manager in VCF?",
+    "category": "Integration",
+    "topics": ["Data Services", "Networking", "Prerequisites"],
+    "reasoning": "Tests understanding of add-on service requirements"
+  },
+  {
+    "question": "How would you implement IP address management across multiple VPCs with overlapping address spaces?",
+    "category": "Networking Concepts",
+    "topics": ["VPC", "IPAM", "NAT", "Isolation"],
+    "reasoning": "Tests understanding of VPC isolation and address management"
+  },
+  {
+    "question": "What's the recommended approach for certificate management across NSX Manager clusters and Edge nodes?",
+    "category": "Security",
+    "topics": ["Certificates", "NSX Manager", "NSX Edge", "Security"],
+    "reasoning": "Practical security and certificate lifecycle management"
+  },
+  {
+    "question": "How do you configure RDMA for vSAN while maintaining NSX overlay networking on the same hosts?",
+    "category": "Architecture & Design",
+    "topics": ["vSAN", "RDMA", "NSX", "Network Design"],
+    "reasoning": "Complex scenario combining high-performance storage and NSX"
+  },
+  {
+    "question": "What troubleshooting steps would you take if VMs in a VPC cannot reach external networks?",
+    "category": "Troubleshooting",
+    "topics": ["VPC", "Transit Gateway", "NAT", "Connectivity"],
+    "reasoning": "Systematic troubleshooting of VPC networking"
+  },
+  {
+    "question": "How does the licensing model change when upgrading from NSX 4.x to VCF 9.0?",
+    "category": "Lifecycle Management",
+    "topics": ["Licensing", "VCF 9.0", "NSX", "Entitlements"],
+    "reasoning": "Tests understanding of licensing changes in VCF 9.0"
+  },
+  {
+    "question": "What's the impact of MTU settings on NSX overlay network performance and how should they be configured?",
+    "category": "Performance & Tuning",
+    "topics": ["MTU", "Overlay", "Performance", "N-VDS"],
+    "reasoning": "Technical understanding of MTU and encapsulation overhead"
+  },
+  {
+    "question": "How would you implement a zero-trust security model using NSX distributed firewall?",
+    "category": "Security",
+    "topics": ["Zero Trust", "Distributed Firewall", "Micro-segmentation"],
+    "reasoning": "Modern security architecture using NSX capabilities"
+  },
+  {
+    "question": "What are the key considerations when planning an NSX Edge cluster for multiple availability zones?",
+    "category": "Architecture & Design",
+    "topics": ["NSX Edge", "Availability Zones", "High Availability"],
+    "reasoning": "Multi-AZ design with edge infrastructure"
+  },
+  {
+    "question": "How do you integrate VCF Operations with NSX to get comprehensive network visibility?",
+    "category": "Operations & Monitoring",
+    "topics": ["VCF Operations", "NSX", "Integration", "Monitoring"],
+    "reasoning": "Integration between operations and networking platforms"
+  },
+  {
+    "question": "What's the recommended approach for managing secrets and credentials in VKS clusters?",
+    "category": "Security",
+    "topics": ["VKS", "Secret Store", "Kubernetes", "Security"],
+    "reasoning": "Kubernetes security and secret management"
+  },
+  {
+    "question": "How would you design network connectivity for a hybrid cloud deployment spanning on-premises VCF and public cloud?",
+    "category": "Architecture & Design",
+    "topics": ["Hybrid Cloud", "Connectivity", "Federation", "Design"],
+    "reasoning": "Complex hybrid cloud networking scenario"
+  },
+  {
+    "question": "What performance optimizations would you apply to NSX for high-throughput workloads?",
+    "category": "Performance & Tuning",
+    "topics": ["Performance", "Optimization", "NSX", "Throughput"],
+    "reasoning": "Performance tuning for demanding workloads"
+  },
+  {
+    "question": "How do you handle IP address conflicts when merging two separate NSX environments?",
+    "category": "Migration & Integration",
+    "topics": ["IP Addressing", "Migration", "Consolidation"],
+    "reasoning": "Practical challenge in environment consolidation"
+  },
+  {
+    "question": "What's the difference between centralized and distributed transit gateways in NSX VPC, and when would you use each?",
+    "category": "Networking Concepts",
+    "topics": ["Transit Gateway", "CTGW", "DTGW", "VPC"],
+    "reasoning": "Understanding of VPC gateway types and use cases"
+  }
+]
+
+
